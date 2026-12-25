@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"amethyst","version":"1.0","name":"Amethyst Client","environment":"client",
+ "entrypoints":{"client":["amethyst.Amethyst"]},"mixins":["amethyst.mixins.json"],
+ "depends":{"minecraft":"1.21.11","fabric-api":"*"}}

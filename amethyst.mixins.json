@@ -1,0 +1,1 @@
+{"required":true,"package":"amethyst.mixin","compatibilityLevel":"JAVA_21","client":["GlowMixin"],"injectors":{"defaultRequire":1}}
